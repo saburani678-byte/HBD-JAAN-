@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Jaani 🤍</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="music/piano.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="stars"></div>
+
+  <section id="page1" class="page active">
+    <div class="card">
+      <h1 class="main-title">The Story Of Us 🤍</h1>
+      <p>Every friendship has a story...<br>But ours became my favourite one.</p>
+      <button onclick="nextPage('page2')">🌸 Begin Adventure</button>
+    </div>
+  </section>
+
+  <section id="page2" class="page">
+    <div class="card">
+      <h1>🔐 Security Check</h1>
+      <p>Hint: What do you lovingly call me?</p>
+      <input type="password" id="password" placeholder="Enter Password">
+      <button onclick="checkPassword()">Unlock 🤍</button>
+      <p id="wrong"></p>
+    </div>
+  </section>
+
+  <section id="page3" class="page">
+    <div class="card">
+      <div class="gift">🎁</div>
+      <h1>A Special Gift For Rabiya</h1>
+      <p>This gift contains infinite love, endless memories, unlimited pagalpanti, and one emotional surprise 💌</p>
+      <button onclick="nextPage('page4')">Open Gift 🎁</button>
+    </div>
+  </section>
+
+  <section id="page4" class="page">
+    <div class="card">
+      <div class="bunny">🐰</div>
+      <h1>Hiiiii Jaaniiiii!!</h1>
+      <p>I'm Bunny, and today I'll guide you through a magical birthday adventure made only for you 🤍</p>
+      <button onclick="nextPage('page5')">Follow Bunny 🐰</button>
+    </div>
+  </section>
+
+  <section id="page5" class="page">
+    <div class="card">
+      <h1>🔮 Oracle Prediction</h1>
+      <p>Compatibility: 100% ❤️</p>
+      <p>Trust: Infinite 🤍</p>
+      <p>Drama: TOO MUCH 😂</p>
+      <h2>Oracle ke calculations ke anusar...</h2>
+      <h1>AAP DONO EK IDEAL MATCH HO 💖</h1>
+      <button onclick="nextPage('page6')">Accept Destiny ✨</button>
+    </div>
+  </section>
+
+  <section id="page6" class="page">
+    <div class="card">
+      <h1>📸 Our Scrapbook</h1>
+      <div class="gallery">
+        <img src="photos/photo1.jpg" alt="Memory 1">
+        <img src="photos/photo2.jpg" alt="Memory 2">
+        <img src="photos/photo3.jpg" alt="Memory 3">
+        <img src="photos/photo4.jpg" alt="Memory 4">
+      </div>
+      <p>Every picture here is a piece of my heart 🤍</p>
+      <button onclick="nextPage('page7')">Next Memory 📖</button>
+    </div>
+  </section>
+
+  <section id="page7" class="page">
+    <div class="card">
+      <h1>🎂 Birthday Celebration</h1>
+      <div class="cake">🎂</div>
+      <p>Make a wish, Jaani...</p>
+      <div class="balloons">🎈 🎈 🎈 🎈 🎈</div>
+      <button onclick="nextPage('page8')">Blow Candles 🕯️</button>
+    </div>
+  </section>
+
+  <section id="page8" class="page">
+    <div class="card letter">
+      <h1>💌 Happy Birthday, Jaani</h1>
+      <p id="typing"></p>
+      <button onclick="nextPage('page9')">Continue 🤍</button>
+    </div>
+  </section>
+
+  <section id="page9" class="page">
+    <div class="card final">
+      <h1>🌌 One Last Thing...</h1>
+      <img src="photos/favourite.jpg" class="final-photo" alt="Favourite Photo">
+      <p class="final-message">
+        Distance badal sakti hai, waqt badal sakta hai, hum badal sakte hain...<br>
+        lekin meri Jaani ki jagah mere dil mein kabhi nahi badlegi.<br><br>
+        <strong>Happy Birthday, Jaani. I Love You Forever 🤍</strong>
+      </p>
+      <button onclick="location.reload()">🌸 See You In Our Next Memory</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+    </html>
